@@ -1,0 +1,23 @@
+@import url(https://fonts.googleapis.com/css2?family=Molengo&display=swap);
+@import url("header.css");
+@import url("hero.css");
+@import url("content.css");
+@import url("currency.css");
+@import url("aboud.css");
+@import url("footer.css");
+
+
+* {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  text-decoration: none;
+  box-sizing: border-box;
+  font-family: 'Molengo', sans-serif;
+  scrollbar-width: none;
+  /* outline: 5px solid red; */
+}
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}

@@ -1,0 +1,124 @@
+.aboud {
+  background-color: #6c63ff;
+  width: 100%;
+  min-height: 442px;
+}
+.aboud-inside {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 50px;
+  padding: 0 10px;
+}
+.aboud-left {
+  padding-top: 50px;
+  max-width: 220px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 27px;
+}
+.aboud-left h2 {
+  font-size: 33px;
+  color: #fff;
+  font-style: light;
+  font-style: italic;
+  font-weight: 0;
+  max-width: 140px;
+  width: 100%;
+}
+hr {
+  width: 58px;
+}
+.aboud-left-box {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 15px;
+}
+.aboud-left-box p {
+  font-size: 22px;
+  color: #fff;
+}
+.aboud-left-box-btn {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50px;
+  border: none;
+  background-color: #fff;
+  cursor: pointer;
+}
+.aboud-right {
+  padding-top: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  overflow-x: scroll;
+  gap: 18px;
+}
+.aboud-right-card {
+  background-color: #fff;
+  min-width: 298px;
+  min-height: 306px;
+  border-radius: 15px;
+  padding: 23px;
+}
+.aboud-right-card-top p {
+  font-size: 20px;
+  color: #000;
+  font-style: italic;
+  max-width: 200px;
+  width: 100%;
+}
+.aboud-right-card-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 19px;
+  padding-top: 55px;
+}
+@media screen and (max-width: 938px) {
+  .aboud {
+    padding-bottom: 50px;
+  }
+  .aboud-inside {
+    flex-direction: column;
+  }
+  .aboud-left {
+    padding-top: 50px;
+    max-width: 400px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 27px;
+  }
+  .aboud-left h2 {
+    font-size: 33px;
+    color: #fff;
+    font-style: light;
+    font-style: italic;
+    text-align: center;
+    font-weight: 0;
+    max-width: 400px;
+    width: 100%;
+  }
+  hr {
+    width: 80%;
+  }
+  .aboud-right {
+    padding-top: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    overflow-x: scroll;
+    width: 90%;
+    gap: 18px;
+  }
+}

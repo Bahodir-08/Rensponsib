@@ -1,0 +1,117 @@
+.footer-inside {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding: 0 10px;
+  padding-top: 107px;
+  padding-bottom: 111px;
+  
+}
+
+.footer-left p {
+  font-size: 17px;
+  color: #b7b3b3;
+  max-width: 317px;
+  width: 100%;
+}
+.footer-nav {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 81px;
+}
+.footer-nav-list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 44px;
+}
+.footer-nav-link {
+  font-size: 18px;
+  color: #000;
+}
+.footer-right {
+  max-width: 223px;
+  width: 100%;
+  min-height: 300px;
+  border-radius: 25px;
+  background-color: #6c63ff;
+  padding: 29px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 11px;
+}
+.footer-right h3 {
+  font-size: 22px;
+  color: #fff;
+  font-weight: 700;
+}
+.footer-right-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.footer-right-box p {
+  font-size: 22px;
+  color: #fff;
+}
+@media screen and (max-width: 938px) {
+    .footer-inside {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  padding-top: 107px;
+  padding-bottom: 80px;
+}
+.footer-left p {
+  font-size: 17px;
+  color: #b7b3b3;
+  text-align: center;
+  max-width: 400px;
+  width: 100%;
+}
+.footer-right {
+  max-width: 400px;
+  width: 100%;
+  min-height: 300px;
+  border-radius: 25px;
+  background-color: #6c63ff;
+  padding: 29px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+}
+.footer-right-box {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 35px;
+}
+.footer-right-box-img {
+    order: 1;
+}
+.footer-right-box p {
+    order: 2;
+}
+.footer-nav {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 150px;
+}
+}
+@media screen and (max-width: 500px) {
+.footer-nav {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 40px;
+}
+}
